@@ -20,7 +20,7 @@ export const TAGLINE_LINES = [
 // Handwritten facts pointing at tagline words (a compact list where there is no room for arrows).
 export const TAGLINE_FACTS = [
   { word: "production", text: "1,900+ automated tests", side: "left" },
-  { word: "ship", text: "2 live platforms in under 3 months", side: "top" },
+  { word: "ship", text: "from first commit to production", side: "top" },
   { word: "software", text: "7 open-source apps, 650+ commits", side: "right" },
 ] as const;
 
@@ -53,7 +53,7 @@ export const PROFILE_IMAGE_HOVER_URL = asset("personal/pfp-hover.webp");
 export const PROFILE_NAME = "Akshit Bansal";
 
 // Sub-headline role string under the name.
-export const PROFILE_ROLE = "Full-Stack Software Engineer · Punjab, India";
+export const PROFILE_ROLE = "Software Engineer · Bengaluru, India";
 
 // Handwritten note drawn beside the profile photo.
 export const PROFILE_NOTE = "hi, that's me!";
@@ -102,7 +102,7 @@ export const BELIEFS = [
 
 // Profile stage: what I am doing now (an item may carry a link), and the domains I have worked across.
 export const CURRENTLY: readonly { text: string; link?: { label: string; href: string } }[] = [
-  { text: "SDE Lead @ Elina Club" },
+  { text: "Founding Engineer @ Stealth Startup" },
   { text: "building ", link: { label: "Kiteloom", href: "https://kiteloom.com" } },
 ];
 export const WORKED_ACROSS = ["FOSS", "Real Estate", "SaaS", "PR", "Design / UI/UX"] as const;

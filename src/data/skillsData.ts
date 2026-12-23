@@ -61,10 +61,7 @@ export const SkillCategories: SkillCategory[] = [
       {
         name: "Next.js",
         Icon: "https://svgl.app/library/nextjs_icon_dark.svg",
-        usedIn: [
-          "Two production platforms on Next.js 16 at Elina Club",
-          "App Router rewrite at Trupeer; Kiteloom's canvas app",
-        ],
+        usedIn: ["App Router rewrite at Trupeer; Kiteloom's canvas app"],
       },
       {
         name: "React",
@@ -131,7 +128,7 @@ export const SkillCategories: SkillCategory[] = [
       {
         name: "Upstash",
         Icon: "https://svgl.app/library/upstash.svg",
-        usedIn: ["Serverless Redis for rate limiting at Trupeer & Elina Club"],
+        usedIn: ["Serverless Redis for rate limiting at Trupeer"],
       },
       {
         name: "Firebase",
@@ -147,7 +144,7 @@ export const SkillCategories: SkillCategory[] = [
         name: "Rate limiting",
         Icon: "",
         usedIn: [
-          "Redis rate limits on Elina Club's lead forms (Upstash)",
+          "Rate-limited REST APIs behind Stealth Startup's lead-capture pipelines",
           "Trupeer password reset; Kiteloom per-user limits",
         ],
       },

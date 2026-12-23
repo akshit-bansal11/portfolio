@@ -108,7 +108,7 @@ interface EntryEdit {
   onChange: (entry: ResumeEntry) => void;
 }
 
-// "Title | subtitle" with "location · dates" on the right, then a link row, intro and bullets.
+// "Title | subtitle" with "location | dates" on the right, then a link row, intro and bullets.
 // With no dates the link takes the right-hand slot, saving a line (most projects).
 function Entry({ entry, edit }: { entry: ResumeEntry; edit?: EntryEdit }) {
   const kit = edit?.kit;
@@ -149,7 +149,7 @@ function Entry({ entry, edit }: { entry: ResumeEntry; edit?: EntryEdit }) {
                   label={`${name}, location`}
                   onChange={(location) => set({ location })}
                 />
-                {" · "}
+                {" | "}
               </>
             )}
             <Txt
@@ -165,7 +165,7 @@ function Entry({ entry, edit }: { entry: ResumeEntry; edit?: EntryEdit }) {
       </div>
       {link && !linkOnTitleRow && <div className="resume-sub">{link}</div>}
       {entry.intro !== undefined && (
-        <p>
+        <p className="resume-sub">
           <Txt
             kit={kit}
             value={entry.intro}
@@ -372,7 +372,7 @@ function buildBlocks(doc: ResumeDocument, header: ResumeHeader, edit?: SheetEdit
               label="Header, job title"
               onChange={field("title")}
             />
-            {" · "}
+            {" | "}
             <Txt
               kit={kit}
               value={header.location}

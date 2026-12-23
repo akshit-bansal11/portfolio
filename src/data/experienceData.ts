@@ -14,27 +14,19 @@ export const experience: ExperienceCategory[] = [
     title: "Work",
     items: [
       {
-        location: "Bathinda (On-Site)",
-        company: "Elina Club Pvt. Ltd.",
-        role: "SDE Lead",
+        location: "India",
+        company: "Stealth Startup",
+        role: "Founding Engineer",
         date: "Jul 2026 - Present",
         generalPoint:
-          "Only engineer at the company — I own frontend, backend, database, automation and deployments.",
+          "Early-stage real-estate startup backed by multiple Indian development groups.",
         points: [
-          {
-            label: "Production Platforms",
-            body: "Built and shipped two production web platforms on Next.js 16, React 19 and TypeScript, from first commit to live site in under three months.",
-          },
-          {
-            label: "Data & APIs",
-            body: "Designed the Postgres (Neon) schema and APIs behind the lead, careers, feedback and newsletter forms, with server-side Zod validation and Upstash Redis rate limiting.",
-          },
-          {
-            label: "Admin Panel",
-            body: "Wrote the admin panel: filterable lead tables, Excel export and viewer/editor roles, on signed httpOnly sessions with scrypt-hashed passwords.",
-          },
+          "Own technical strategy and co-own the product roadmap with the founders, defining the system architecture, tech stack and infrastructure for a greenfield real-estate platform built 0-to-1.",
+          "Lead engineering hiring and technical interviews, and mentor interns and junior engineers while staying hands-on.",
+          "Hold end-to-end ownership of product design, frontend, backend, data modeling, CI/CD and cloud infrastructure, taking the platform from first commit to production.",
+          "Architected 4 automated lead-capture pipelines ingesting 100+ leads/month from web forms, Meta and Google ads, offline campaigns and referrals into an RBAC-gated operations console, backed by schema-validated REST APIs with rate limiting.",
         ],
-        skills: ["Next.js", "React", "TypeScript", "PostgreSQL", "Neon", "Zod", "Upstash", "Redis"],
+        skills: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL"],
       },
       {
         location: "Remote",
