@@ -24,9 +24,9 @@ export const projects: ProjectItem[] = [
   },
   {
     title: "Edgepad",
-    notes: ["26 stars, 4 forks, 258 downloads", "300+ tests"],
+    notes: ["100+ stars, 12 forks, 2,600+ downloads", "29 releases, 300+ tests"],
     description:
-      "Turns an Android phone into a Bluetooth trackpad, media remote and control panel for a Windows laptop or a Mac. Corner dials, multi-finger gestures, an on-screen keyboard and a gamepad. No account, no server, no telemetry.",
+      "Turns an Android phone into a Bluetooth trackpad, media remote and control panel for a Windows, macOS or Linux laptop. Corner dials, multi-finger gestures, an on-screen keyboard and a gamepad. No account, no server, no telemetry.",
     imgUrl: asset("projects/edgepad/preview.svg"),
     logoUrl: asset("projects/edgepad/logo.svg"),
     videoUrl: asset("projects/edgepad/demo.mp4"),

@@ -1,8 +1,8 @@
 # Hi, I'm Akshit Bansal 👋
 
-> Full-stack software engineer — shipping production software for the web, Android and Windows.
+> Software engineer in Bengaluru, India — shipping production software for the web, Android and Windows.
 
-I'm SDE-1 & Chief Advisor at **Elina Club**, Co-Founder & CTO of a stealth startup, and founder of [**Kiteloom**](https://kiteloom.com). Before that I interned as a full-stack developer at [**Trupeer**](https://trupeer.ai) in Bengaluru.
+I'm the founding engineer at a stealth real-estate startup, and founder of [**Kiteloom**](https://kiteloom.com). Before that I interned as a full-stack developer at [**Trupeer**](https://trupeer.ai) in Bengaluru.
 
 I care about shipping clean, typed, well-tested code — and I have a bias for building things that actually work in production.
 
@@ -20,16 +20,14 @@ I care about shipping clean, typed, well-tested code — and I have a bias for b
 
 ## 💼 Experience
 
-### SDE-1 & Chief Advisor — Elina Club Pvt. Ltd. *(Jul 2026 – Present · Bathinda, On-Site)*
+### Founding Engineer — Stealth Startup *(Jul 2026 – Present · India)*
 
-- Only engineer at the company: own frontend, backend, database, automation and deployments, and advise leadership on product and tech.
-- Built and shipped two production web platforms on Next.js 16, React 19 and TypeScript — about 350 commits in under three months.
-- Designed the Postgres (Neon) schema and APIs behind the lead, careers, feedback and newsletter forms, with Zod validation and Upstash Redis rate limiting.
-- Wrote the admin panel: filterable lead tables, Excel export and viewer/editor roles on signed httpOnly sessions with scrypt-hashed passwords.
+Early-stage real-estate startup backed by multiple Indian development groups.
 
-### Co-Founder & CTO — Stealth Startup *(Jul 2026 – Present)*
-
-- Own the technical direction, architecture and engineering of an early-stage company still in stealth.
+- Own technical strategy and co-own the product roadmap with the founders, defining the system architecture, tech stack and infrastructure for a greenfield real-estate platform built 0-to-1.
+- Lead engineering hiring and technical interviews, and mentor interns and junior engineers while staying hands-on.
+- Hold end-to-end ownership of product design, frontend, backend, data modeling, CI/CD and cloud infrastructure, taking the platform from first commit to production.
+- Architected 4 automated lead-capture pipelines ingesting 100+ leads/month from web forms, Meta and Google ads, offline campaigns and referrals into an RBAC-gated operations console, backed by schema-validated REST APIs with rate limiting.
 
 ### Founder — [Kiteloom](https://kiteloom.com) *(Jan 2026 – Present)*
 
@@ -50,7 +48,7 @@ I care about shipping clean, typed, well-tested code — and I have a bias for b
 | Project | Description | Stack |
 |---|---|---|
 | [**Kiteloom**](https://kiteloom.com) | Real-time collaborative whiteboard in the browser, no account needed. | Next.js · TypeScript · Yjs · Convex |
-| [**Edgepad**](https://edgepad.akshitbansal.dev) · [↗](https://github.com/akshit-bansal11/edgepad) | An Android phone as a Bluetooth trackpad, media remote and control panel for a Windows laptop or a Mac. | Kotlin · C# · .NET · Swift |
+| [**Edgepad**](https://edgepad.akshitbansal.dev) · [↗](https://github.com/akshit-bansal11/edgepad) | An Android phone as a Bluetooth trackpad, media remote and control panel for a Windows, macOS or Linux laptop. | Kotlin · C# · .NET · Swift |
 | [**Offkit**](https://github.com/akshit-bansal11/offkit) | A Windows desktop app with 37 local file tools; nothing is uploaded. | Next.js · TypeScript · Rust · Slint |
 | [**Inlay**](https://inlay.akshitbansal.dev) · [↗](https://github.com/akshit-bansal11/inlay) | Live Spotify widgets set into the Windows 11 desktop. A light alternative to Rainmeter. | Rust · Direct2D |
 | [**Saltcellar**](https://saltcellar.akshitbansal.dev) · [↗](https://github.com/akshit-bansal11/saltcellar) | A local-only encrypted vault for passwords, environment keys and backup codes on Windows. | Rust · Tauri · TypeScript |

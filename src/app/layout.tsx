@@ -55,7 +55,7 @@ const spaceGrotesk = Space_Grotesk({
 // Site-wide <head> metadata (title, description, favicon).
 export const metadata: Metadata = {
   title: "Akshit Bansal | Portfolio",
-  description: "Personal portfolio of Akshit Bansal, a Full Stack Developer & Designer.",
+  description: "Personal portfolio of Akshit Bansal, a software engineer in Bengaluru, India.",
   icons: {
     icon: "/favicon.svg",
   },

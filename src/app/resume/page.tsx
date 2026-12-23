@@ -14,7 +14,7 @@ import "./resume.css";
 export const metadata: Metadata = {
   title: "Resume | Akshit Bansal",
   description:
-    "Resume of Akshit Bansal, a full-stack software engineer: one-page resume, printable as PDF.",
+    "Resume of Akshit Bansal, a software engineer in Bengaluru, India: one-page resume, printable as PDF.",
   alternates: { canonical: "/resume" },
 };
 

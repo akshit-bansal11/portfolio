@@ -47,8 +47,8 @@ export interface ResumeContent {
 
 const RESUME_HEADER: ResumeHeader = {
   name: "Akshit Bansal",
-  title: "Full-Stack Software Engineer",
-  location: "Punjab, India",
+  title: "Software Engineer",
+  location: "Bengaluru, India | Open to Remote",
   links: [
     { label: "+91 70092 50361", href: "tel:+917009250361" },
     { label: "er.akshitbansal11@gmail.com", href: "mailto:er.akshitbansal11@gmail.com" },
@@ -67,8 +67,6 @@ const gh = (repo: string): ResumeLink => ({
 });
 
 const KITELOOM_LINK: ResumeLink = { label: "kiteloom.com", href: "https://kiteloom.com" };
-const TRUPEER_LINK: ResumeLink = { label: "trupeer.ai", href: "https://www.trupeer.ai/" };
-
 /* ------------------------------------------------------------------ */
 /* One page                                                            */
 /* ------------------------------------------------------------------ */
@@ -78,43 +76,37 @@ const RESUME_ONE_PAGE: ResumeDocument = {
     {
       kind: "text",
       heading: "Summary",
-      text: "Full-stack software engineer building production web, desktop and Android software with TypeScript, React, Next.js, Node.js and Rust. Sole engineer at Elina Club, where two web platforms went from first commit to production in under three months. Previously at Trupeer AI, cut subtitle compute cost by about 70% by moving processing into the browser.",
+      text: "Software engineer owning production systems from architecture and strategy through delivery. As founding engineer at a stealth real-estate startup, leads architecture, roadmap and hiring for a 0-to-1 platform. Specializes in distributed real-time sync (Yjs CRDTs, WebSockets), in-browser compute (WebAssembly) and LLM systems on TypeScript, React, Next.js, Node.js and PostgreSQL.",
     },
     {
       kind: "entries",
       heading: "Experience",
       entries: [
         {
-          title: "Elina Club Pvt. Ltd.",
+          title: "Stealth Startup",
           dates: "Jul 2026 – Present",
-          subtitle: "SDE Lead",
-          location: "Bathinda, India",
+          subtitle: "Founding Engineer",
+          location: "India",
+          intro: "Early-stage real-estate startup backed by multiple Indian development groups",
           bullets: [
-            "Own the full stack as the company's only engineer: frontend, backend, database, CI/CD and deployments.",
-            "Built and launched two production web platforms with Next.js 16, React 19 and TypeScript in under three months.",
-            "Designed the PostgreSQL (Neon) schema, REST APIs and role-based admin console behind four lead-capture pipelines, with Zod validation and Redis rate limiting.",
+            "Own technical strategy and co-own the product roadmap with the founders, defining the system architecture, tech stack and infrastructure for a greenfield real-estate platform built 0-to-1.",
+            "Lead engineering hiring and technical interviews, and mentor interns and junior engineers while staying hands-on.",
+            "Hold end-to-end ownership of product design, frontend, backend, data modeling, CI/CD and cloud infrastructure, taking the platform from first commit to production.",
+            "Architected 4 automated lead-capture pipelines ingesting 100+ leads/month from web forms, Meta and Google ads, offline campaigns and referrals into an RBAC-gated operations console, backed by schema-validated REST APIs with rate limiting.",
           ],
         },
         {
-          title: "Kiteloom",
-          link: KITELOOM_LINK,
-          dates: "Nov 2025 – Present",
-          subtitle: "Founder (in development)",
-          bullets: [
-            "Building an infinite canvas for sketches, wireframes and diagrams with real-time collaboration on Yjs CRDTs (Next.js, TypeScript, Convex).",
-            "Set up email, Google OAuth and 2FA sign-in (Better Auth), Paddle billing and Sentry; CI runs 70+ unit test files and Playwright E2E tests.",
-          ],
-        },
-        {
-          title: "Trupeer AI",
-          link: TRUPEER_LINK,
+          title: "Trupeer",
           dates: "Jan 2026 – Jul 2026",
           subtitle: "Full-Stack Intern",
           location: "Bengaluru, India",
+          intro:
+            "AI video platform used by 50,000+ teams in 100+ countries, backed by RTP Global and Salesforce Ventures",
           bullets: [
-            "Moved subtitle generation into the browser with FFmpeg WASM and ElevenLabs Scribe v2, cutting compute cost by about 70% and adding 90+ languages.",
-            "Rebuilt the Chrome extension recorder on WebCodecs with chunked IndexedDB writes, fixing data loss on recordings over 30 minutes.",
-            "Secured password reset with Redis sliding-window rate limits, short-lived JWTs and reCAPTCHA v3; built the typed REST client for the Next.js App Router rewrite.",
+            "Re-architected the 4-stage AI subtitle pipeline to run client-side (FFmpeg compiled to WebAssembly, ElevenLabs Scribe v2), cutting server compute cost by ~70% and expanding subtitle support to 90+ languages.",
+            "Rebuilt the Chrome extension recorder on WebCodecs and chunked IndexedDB writes, ending data loss on 30+ minute recordings.",
+            "Shipped an LLM-powered landing-page generator (Anthropic API) that turns a written brief into a branded page across 5 templates.",
+            "Hardened authentication against OWASP A07 with rate limiting, short-lived JWTs, reCAPTCHA v3 and honeypot fields, and built the typed API client layer for the Next.js App Router rewrite.",
           ],
         },
       ],
@@ -124,11 +116,14 @@ const RESUME_ONE_PAGE: ResumeDocument = {
       heading: "Projects",
       entries: [
         {
-          title: "Flick (in development)",
-          link: gh("flick"),
-          subtitle: "Rust, Tauri, React, TypeScript",
+          title: "Kiteloom",
+          link: KITELOOM_LINK,
+          subtitle: "Next.js, TypeScript, Yjs, WebSockets, Convex",
           bullets: [
-            "Keyboard-first Windows launcher for apps, files, system commands and AI chat with provider fallback; fuzzy search over 305K file paths at p95 ≤ 4.7 ms; 470+ tests.",
+            "Architected a 0-to-1 real-time collaborative infinite-canvas platform unifying whiteboarding, flowcharting and UI design, featuring shape-to-CSS code generation and checkpoint-based state rollback.",
+            "Engineered conflict-free distributed editing using Yjs CRDTs over a custom Node.js WebSocket sync server, implementing the Yjs awareness protocol for live cursors and presence, ephemeral in-memory room lifecycles, and local-first persistence via IndexedDB.",
+            "Designed a Convex backend with role-based access control across boards, members, invites, revocable share links, version history and threaded comments. Enforced per-endpoint rate limiting and audit logging, and validated authorization boundaries against IDOR exploits with Playwright E2E test suites.",
+            "Developed AI agents that participate as first-class CRDT peers, co-editing boards concurrently with users to generate diagrams and UI layouts from prompts and restyle or reorganize existing content.",
           ],
         },
         {
@@ -136,24 +131,20 @@ const RESUME_ONE_PAGE: ResumeDocument = {
           link: gh("edgepad"),
           subtitle: "Kotlin, C#, .NET, Swift, Bluetooth RFCOMM",
           bullets: [
-            "Android app that works as a trackpad, keyboard, media remote and virtual Xbox controller for Windows and macOS over a custom Bluetooth protocol with two-way state sync.",
-            "26 GitHub stars, 4 forks, 12 releases and 258 release downloads; 25 merged pull requests, 300+ tests.",
+            "Built an open-source Android app that turns a phone into a laptop trackpad, keyboard, Xbox gamepad, media remote and pen: 100+ GitHub stars, 12 forks, 2,600+ downloads across 29 releases, 25 merged PRs.",
+            "Shipped native host apps for Windows (.NET), macOS (Swift) and Linux (BlueZ, uinput) over a single versioned binary protocol on Bluetooth RFCOMM, with variable-length 2–258-byte frames and pointer-move coalescing.",
+            "Implemented multi-device support with trust-on-first-use (TOFU) pairing: trusted phones persist, a single active controller holds the session, and a takeover locks out the previous device for 30 seconds.",
+            "Built bidirectional text and image clipboard sync, multi-finger and drawn-shape gestures, and a macro deck that launches apps, files and URLs from a host-owned action table, so a paired phone can never redirect a macro.",
           ],
         },
         {
-          title: "Saltcellar",
-          link: gh("saltcellar"),
-          subtitle: "Rust, Tauri, TypeScript",
+          title: "Flick",
+          link: gh("flick"),
+          subtitle: "Rust, Tauri, React, TypeScript",
           bullets: [
-            "Offline secrets vault for Windows, macOS and Linux with AES-256-GCM envelope encryption under Argon2id, no network access, clipboard auto-clear and signed release builds.",
-          ],
-        },
-        {
-          title: "Offkit",
-          link: gh("offkit"),
-          subtitle: "Rust, Slint, Next.js, WebAssembly",
-          bullets: [
-            "37 offline media, PDF, image and developer tools shipped as a native Rust desktop app and a WebAssembly web app from one tool registry; 800+ tests.",
+            "Built a keyboard-first Windows launcher as a 7-crate Rust workspace on Tauri, with 5 modes (open, commands, calc, ask, projects) behind single-character prefixes.",
+            "Achieved 4.7 ms p95 file search across 305K indexed paths (25 ms budget), 0.25 ms command matching across 2,000 apps and 0–1 ms launch latency, with typo-tolerant fuzzy matching and frecency ranking on a 7-day half-life.",
+            "Integrated bring-your-own-model AI across 8 providers (Ollama, LM Studio, llama.cpp, OpenRouter, Anthropic, OpenAI and more) with automatic failover on errors, HTTP 429 and 5xx responses, and API keys stored write-only in Windows Credential Manager.",
           ],
         },
       ],
@@ -162,21 +153,36 @@ const RESUME_ONE_PAGE: ResumeDocument = {
       kind: "pairs",
       heading: "Skills",
       pairs: [
-        { label: "Languages", value: "TypeScript, SQL, Go, Rust, Kotlin, C#, Swift" },
+        {
+          label: "Languages",
+          value: "TypeScript, JavaScript, Python, SQL, HTML, CSS, Rust, Kotlin, C#, Swift",
+        },
         {
           label: "Frameworks & Data",
           value:
-            "React, Next.js, WebAssembly, Node.js, Express, REST, Convex, PostgreSQL, Redis, Cloudflare D1, KV and R2",
+            "React, Next.js, Node.js, Express, PostgreSQL, Redis, MongoDB, Convex, WebAssembly",
+        },
+        {
+          label: "AI",
+          value:
+            "LLM APIs (Anthropic, Gemini, OpenRouter) with failover, AI agents, Ollama, llama.cpp, ElevenLabs, MCP, Claude Code",
         },
         {
           label: "System Design",
           value:
-            "Rate limiting, caching, load balancing, real-time sync (WebSockets, CRDTs), circuit breakers, retries with backoff, event-driven architecture",
+            "REST API design, caching, Redis rate limiting, load balancing, real-time sync (WebSockets, CRDTs), RBAC, binary protocols",
         },
-        { label: "Security", value: "OAuth, JWT, 2FA, AES-GCM, Argon2" },
         {
-          label: "Testing & DevOps",
-          value: "Vitest, Playwright, React Testing Library, GitHub Actions, Sentry, PostHog",
+          label: "Infra & DevOps",
+          value: "Docker, Kubernetes, CI/CD (GitHub Actions), Vercel, Cloudflare, Sentry, PostHog",
+        },
+        {
+          label: "Security & Testing",
+          value: "OAuth, JWT, 2FA, AES-GCM, Argon2; Vitest, Playwright, React Testing Library",
+        },
+        {
+          label: "Certifications",
+          value: "HackerRank Certified in JavaScript, SQL, CSS, React and Node.js",
         },
       ],
     },
@@ -187,15 +193,9 @@ const RESUME_ONE_PAGE: ResumeDocument = {
         {
           title: "B.Tech, Computer Science and Engineering",
           dates: "Aug 2022 – Jun 2026",
-          subtitle: "Maharaja Ranjit Singh Punjab Technical University",
-          location: "Bathinda, India",
+          subtitle: "GZSCCET, Maharaja Ranjit Singh Punjab Technical University",
         },
       ],
-    },
-    {
-      kind: "text",
-      heading: "Certifications",
-      text: "Google Cloud Generative AI Learning Path; HackerRank Frontend Developer (React), SQL and Node.js",
     },
   ],
 };
